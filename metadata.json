@@ -1,0 +1,6 @@
+{
+  "name": "SOUVIK-OS // Personal Multiverse",
+  "description": "Souvik-OS — a personal Spider-Verse inspired digital universe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
